@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #8B0000;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #c0392b;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+nav div {
+    color: white;
+    padding: 8px 20px;
+    cursor: pointer;
+    background-color: #922b21;
+    border-radius: 4px;
+}
+
+nav div:hover {
+    background-color: #6e1f1a;
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+}
+
+section {
+    display: block;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #8B0000;
+    color: white;
+}
+
+form {
+    margin: 10px 0;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+select, input[type="submit"] {
+    padding: 6px 12px;
+    font-size: 14px;
+}
+
+input[type="submit"] {
+    background-color: #8B0000;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+dl dt {
+    font-weight: bold;
+    margin-top: 10px;
+    color: #8B0000;
+}
+
+dl dd {
+    margin-left: 20px;
+}
+
+section img {
+    height: 300px;
+    width: auto;
+    margin: 10px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
